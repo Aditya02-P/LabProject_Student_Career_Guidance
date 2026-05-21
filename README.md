@@ -462,10 +462,4 @@ Please ensure your code follows the existing style and that the backend and fron
 
 ---
 
-## 📄 License
-
-This project is intended for educational purposes as a lab project. See the repository owner for licensing details.
-
----
-
 <p align="center">Made with ❤️ for students navigating their career journey</p>
